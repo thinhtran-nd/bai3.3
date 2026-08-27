@@ -1,0 +1,14 @@
+D:\Users\Quang Nhat\source\repos\hello2\bin\Debug\net10.0\hello2.exe
+D:\Users\Quang Nhat\source\repos\hello2\bin\Debug\net10.0\hello2.deps.json
+D:\Users\Quang Nhat\source\repos\hello2\bin\Debug\net10.0\hello2.runtimeconfig.json
+D:\Users\Quang Nhat\source\repos\hello2\bin\Debug\net10.0\hello2.dll
+D:\Users\Quang Nhat\source\repos\hello2\bin\Debug\net10.0\hello2.pdb
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.AssemblyInfoInputs.cache
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.AssemblyInfo.cs
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.csproj.CoreCompileInputs.cache
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.dll
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\refint\hello2.dll
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.pdb
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\hello2.genruntimeconfig.cache
+D:\Users\Quang Nhat\source\repos\hello2\obj\Debug\net10.0\ref\hello2.dll
